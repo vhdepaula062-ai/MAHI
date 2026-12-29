@@ -1,0 +1,8 @@
+Arquivo: index.html
+```html
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Exemplo MAHI</title><link rel="stylesheet" href="style.css"></head><body><main><h1>MAHI</h1><p>Importação de texto funcionando.</p></main></body></html>
+```
+Arquivo: style.css
+```css
+body{margin:0;background:#13161a;color:#fff;font:16px system-ui}main{max-width:600px;margin:auto;padding:28px}
+```

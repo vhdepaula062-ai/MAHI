@@ -1,0 +1,12 @@
+*.exe
+*.dll
+*.pyd
+*.zip
+*.msi
+.env
+.env.*
+Dados/
+Dados-MAHI/
+target/
+node_modules/
+.gitignore.bak

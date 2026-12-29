@@ -1,0 +1,4 @@
+interface:
+  display_name: "MAHI"
+  short_description: "Cria projetos completos para importar na MAHI"
+  default_prompt: "Crie o projeto completo para a MAHI, respeitando a linguagem solicitada."
