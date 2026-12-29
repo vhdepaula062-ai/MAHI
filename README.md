@@ -13,6 +13,8 @@
 
 > **Status da distribuição:** prévia Community 2.0.0-rc.1 disponível para Windows x64. A Skill está disponível; o conector MCP compilado continua em validação. O instalador não é assinado digitalmente. Consulte os avisos de terceiros, o SHA-256 e os requisitos antes de instalar.
 
+_As ilustrações são diagramas vetoriais explicativos inspirados na interface real da MAHI; não são capturas de tela._
+
 ## O que é a MAHI?
 
 A MAHI é um construtor local de projetos que interpreta a entrega de código em texto, reconhece arquivos e caminhos relativos, revisa a estrutura e monta os arquivos em uma pasta escolhida. Ela foi criada para complementar modelos de IA que produzem software e interfaces.
@@ -39,6 +41,8 @@ O fluxo reutiliza o código e os arquivos gerados pela IA localmente, evitando r
 A MAHI não substitui o seu gerenciador de dependências nem garante que qualquer resposta incompleta de uma IA compile. Não execute projetos ou scripts desconhecidos.
 
 ## Instalação do aplicativo
+
+![Ilustração da instalação da prévia MAHI Community](docs/instalacao.svg)
 
 **Prévia Community 2.0.0-rc.1 disponível.** Os passos abaixo descrevem o fluxo desta versão de teste pública. Não é necessário clonar nem compilar o motor proprietário.
 
@@ -70,6 +74,8 @@ O botão **Atualizar** consulta as releases públicas estáveis deste repositór
 Para remover a distribuição quando instalada, use a opção de desinstalação do Windows ou o desinstalador da pasta do aplicativo. Faça backup dos seus projetos e da pasta de dados antes da remoção. Não apague pastas de trabalho que deseja manter.
 
 ## Skill MAHI
+
+![Ilustração da Skill, do MCP opcional e do aplicativo local](docs/ecossistema.svg)
 
 A Skill é um conjunto de orientações de geração de projetos para clientes compatíveis. Ela não depende do motor MAHI para ser lida.
 
