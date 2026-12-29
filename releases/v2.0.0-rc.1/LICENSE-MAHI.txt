@@ -1,0 +1,24 @@
+CONTRATO DE LICENÇA DE USO — MAHI COMMUNITY
+Termos aprovados pela BYET para MAHI Community, prévia 2.0.0-rc.1.
+
+1. TITULAR E CONCESSÃO
+A MAHI Community é um software da BYET. Se estes termos forem aceitos, a BYET concede licença gratuita, não exclusiva e não transferível para instalar e usar o software em computadores sob seu controle, para fins pessoais, educacionais e profissionais lícitos. Não há cobrança automática, assinatura obrigatória ou cessão da titularidade do código-fonte.
+
+2. DIREITOS RESERVADOS E PROJETOS
+O código proprietário, marca e materiais da MAHI permanecem protegidos. Sem autorização escrita da BYET, não é permitido redistribuir o software proprietário, vender suas cópias, publicá-lo com outra marca, clonar ou realizar reprodução substancial de seus elementos proprietários. A licença não transfere direitos sobre componentes de terceiros. Seus próprios projetos e materiais continuam sob seus direitos e as licenças dos respectivos insumos. A MAHI não garante titularidade ou licenciamento de conteúdo fornecido por você. Nenhuma disposição impede atos permitidos por lei, exceções legais, interoperabilidade, auditoria de segurança legítima, exercício de direitos indisponíveis ou permissões expressas das licenças de terceiros.
+
+3. USO RESPONSÁVEL E COMPONENTES MICROSOFT
+Não use nem distribua o software ou seus componentes para atividades ilícitas, fraudulentas, enganosas ou maliciosas. O código redistribuível Microsoft que integra os binários Python e outros componentes permanece de titularidade da Microsoft. Você não poderá remover ou alterar avisos de copyright, marcas ou patentes desse código, sugerir endosso da Microsoft, distribuir esse código para plataformas que não sejam sistemas, ambientes de execução ou plataformas de aplicações Microsoft, nem incorporá-lo a programas maliciosos, enganosos ou ilícitos. Distribuidores somente poderão redistribuí-lo nas condições expressamente autorizadas pelos seus termos e deverão exigir de distribuidores subsequentes e usuários externos proteção equivalente à exigida pelos termos aplicáveis da Microsoft. O presente contrato não amplia direitos de redistribuição Microsoft ou direitos sob qualquer licença de terceiros. Consulte os termos e avisos originais, inclusive:
+https://raw.githubusercontent.com/python/cpython/v3.15.2/PC/crtlicense.txt
+https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist/
+https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution
+
+4. DEPENDÊNCIAS E LICENÇAS DE TERCEIROS
+Componentes de terceiros são regidos pelas licenças fornecidas junto ao aplicativo e prevalecem para esses componentes em caso de conflito. Não se restringem os direitos concedidos pelas licenças permissivas ou de código aberto. Consulte THIRD-PARTY-NOTICES.txt, THIRD-PARTY-LICENSES.zip e WEBVIEW2-SDK-LICENSE.txt. Windows 10/11 x64 suportado, VC++ Redistributable x64 oficial 14.51.36247.0 ou superior e WebView2 Evergreen Runtime são pré-requisitos externos, sujeitos aos termos dos fornecedores, obtidos diretamente da Microsoft. A MAHI não os instala automaticamente.
+
+5. LIMITES E GARANTIAS
+O software é disponibilizado no estado em que se encontra, dentro dos limites permitidos pela legislação aplicável, sem garantia de adequação a todos os projetos ou ausência de falhas. Faça cópias de segurança e revise códigos, dependências e artefatos gerados antes de executá-los ou distribuí-los. Nenhuma proteção contra engenharia reversa ou cópia é absoluta; não se promete inviolabilidade. Não se excluem responsabilidades e garantias que a legislação não permita excluir.
+
+6. ACEITAÇÃO E ENCERRAMENTO
+A instalação e o uso após aceitação expressa indicam concordância com os termos aprovados. Se não concordar, não instale nem use. A autorização de uso pode ser encerrada por violação material, observados os direitos legais. A licença de terceiros continua aplicável aos respectivos componentes. O desinstalador remove os arquivos do programa listados no pacote; não deve apagar projetos ou dados pessoais do usuário.

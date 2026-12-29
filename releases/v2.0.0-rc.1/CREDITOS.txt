@@ -1,0 +1,6 @@
+MAHI Community / BYET
+PREVIA 2.0.0-rc.1. DISTRIBUICAO SOB OS TERMOS DA LICENCA.
+O motor-fonte da MAHI e proprietario; bibliotecas de terceiros permanecem sob suas licencas.
+Consulte LICENSE-MAHI.txt, THIRD-PARTY-NOTICES.txt, THIRD-PARTY-LICENSES.zip e WEBVIEW2-SDK-LICENSE.txt.
+Requisitos externos: Windows 10/11 x64 suportado, Microsoft Visual C++ Redistributable x64 14.51.36247.0 ou superior e Microsoft Edge WebView2 Evergreen Runtime. Obtenha diretamente da Microsoft.
+O pacote inclui MPL-2.0-THIRD-PARTY-SOURCES.zip dos componentes de terceiros; preservar esse arquivo junto a distribuicao e conforme os avisos. Nenhuma fonte proprietaria da MAHI faz parte deste pacote.

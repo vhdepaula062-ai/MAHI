@@ -7,11 +7,11 @@
   <img src="https://img.shields.io/badge/Windows-x64-111827?style=flat-square" alt="Windows x64">
   <img src="https://img.shields.io/badge/Distribui%C3%A7%C3%A3o-Community-6366f1?style=flat-square" alt="Community">
   <img src="https://img.shields.io/badge/Skill-Dispon%C3%ADvel-22c55e?style=flat-square" alt="Skill disponível">
-  <img src="https://img.shields.io/badge/Instalador-Em_valida%C3%A7%C3%A3o-eab308?style=flat-square" alt="Instalador em validação">
+  <img src="https://img.shields.io/badge/Instalador-Pr%C3%A9via_2.0.0--rc.1-22c55e?style=flat-square" alt="Instalador prévia 2.0.0-rc.1">
 </p>
 <p align="center"><a href="#instalação-do-aplicativo">Aplicativo</a> · <a href="#skill-mahi">Skill MAHI</a> · <a href="docs/MCP.md">MCP local</a> · <a href="#como-funciona">Como funciona</a> · <a href="https://discord.gg/9hFHU5vDxD">Comunidade BYET</a></p>
 
-> **Status da distribuição:** repositório público de documentação e integração. A Skill MAHI já está disponível para clonar. O instalador Windows e o conector MCP compilado ainda estão em validação para distribuição pública; nenhum binário foi disponibilizado aqui. Quando houver uma release pública aprovada, o download estará na seção [Releases](https://github.com/vhdepaula062-ai/MAHI/releases).
+> **Status da distribuição:** prévia Community 2.0.0-rc.1 disponível para Windows x64. A Skill está disponível; o conector MCP compilado continua em validação. O instalador não é assinado digitalmente. Consulte os avisos de terceiros, o SHA-256 e os requisitos antes de instalar.
 
 ## O que é a MAHI?
 
@@ -34,21 +34,26 @@ A MAHI é um construtor local de projetos que interpreta a entrega de código em
 4. Crie o projeto e, somente depois de verificar os arquivos e dependências, use a compilação.
 5. Abra e teste o resultado de acordo com a tecnologia do projeto.
 
+O fluxo reutiliza o código e os arquivos gerados pela IA localmente, evitando reenviar o projeto inteiro a cada ajuste e reduzindo interações, retrabalho e potencial consumo de tokens. Isso não garante economia específica: depende do modelo, do projeto e de quantas correções são necessárias.
+
 A MAHI não substitui o seu gerenciador de dependências nem garante que qualquer resposta incompleta de uma IA compile. Não execute projetos ou scripts desconhecidos.
 
 ## Instalação do aplicativo
 
-**O instalador está pendente de publicação pública.** Os passos abaixo descrevem o fluxo quando a versão de Community for disponibilizada. Não é necessário clonar nem compilar o motor proprietário.
+**Prévia Community 2.0.0-rc.1 disponível.** Os passos abaixo descrevem o fluxo desta versão de teste pública. Não é necessário clonar nem compilar o motor proprietário.
 
 ### 1. Requisitos
 
 - Windows 10/11 de 64 bits.
+- [Microsoft Visual C++ Redistributable x64 oficial](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist/) 14.51.36247.0 ou superior, instalado separadamente.
 - [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/#download-section).
 - Dependências da tecnologia que você escolher para o projeto: por exemplo Rust/Cargo, Node.js/npm, Python, Go ou Microsoft C++ Build Tools, conforme a linguagem. Elas não são todas incluídas no instalador.
 
 ### 2. Baixar
 
-Após a publicação, acesse [Releases](https://github.com/vhdepaula062-ai/MAHI/releases) e escolha o instalador Windows x64 correspondente. Confira versão, tamanho, avisos de terceiros e SHA-256 informados nos assets. Não baixe instaladores de fontes desconhecidas.
+**[Baixar instalador Windows x64 — 2.0.0-rc.1 (27,9 MB)](https://github.com/vhdepaula062-ai/MAHI/raw/main/releases/v2.0.0-rc.1/MAHI-Community-2.0.0-rc.1-x64.exe)**
+
+[SHA-256](releases/v2.0.0-rc.1/SHA256SUMS.txt) · [Licença MAHI](releases/v2.0.0-rc.1/LICENSE-MAHI.txt) · [Avisos](releases/v2.0.0-rc.1/THIRD-PARTY-NOTICES.txt) · [Licenças de terceiros](releases/v2.0.0-rc.1/THIRD-PARTY-LICENSES.zip) · [Fontes MPL-2.0](releases/v2.0.0-rc.1/MPL-2.0-THIRD-PARTY-SOURCES.zip). Teste primeiro em ambiente isolado. O Microsoft Defender não detectou ameaças na verificação local, o que não garante segurança absoluta.
 
 ### 3. Instalar
 
